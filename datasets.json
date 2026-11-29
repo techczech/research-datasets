@@ -94,6 +94,26 @@
     "notes": "Inspected as a possible cross-check for the revolution analysis but not merged or used as its dataset. The provider requests citation of the Archigos introduction paper; the page does not state an unrestricted redistribution licence."
   },
   {
+    "id": "aristotle-parallel-reader",
+    "title": "Aristotle Parallel Reader Greek corpus",
+    "provider": "John Boyer",
+    "url": "https://github.com/johnhboyer-sys/aristotle-reader/tree/19ac26c00348b4dd38f295add7d30cd3cb80fb99/corpus/greek",
+    "access": "open",
+    "licence": {
+      "name": "CC0 1.0 notice for corpus/greek files, with separate terms for other source files",
+      "url": "https://github.com/johnhboyer-sys/aristotle-reader/blob/19ac26c00348b4dd38f295add7d30cd3cb80fb99/corpus/greek/README.md#licence"
+    },
+    "data": "Line-level Greek texts from editions of Aristotle and works transmitted under his name, with work, edition and location metadata. Most line files were exported from licensed TLG source editions and documented by work. The project also carries a separately lineated First1KGreek De Plantis and a TLG-derived Rhetorica ad Alexandrum outside corpus/greek.",
+    "citation": "https://github.com/johnhboyer-sys/aristotle-reader/blob/19ac26c00348b4dd38f295add7d30cd3cb80fb99/corpus/greek/README.md",
+    "snacks": [],
+    "found": {
+      "date": "2026-11-29",
+      "context": "Greek words for wisdom"
+    },
+    "checked": "2026-11-29",
+    "notes": "The software has a separate MIT licence. The De Plantis file identifies CC BY-SA 4.0. The line files' CC0 declaration does not establish the rights of each upstream editorial apparatus or apply to the raw TLG database. The research preview uses the pinned commit shown in the URL."
+  },
+  {
     "id": "babelstone-jurchen",
     "title": "BabelStone Jurchen script resources",
     "provider": "Andrew West / BabelStone",
@@ -893,6 +913,46 @@
     },
     "checked": "2026-11-21",
     "notes": "The literally check pins the 2019 corpora, generated in February 2020. OCR errors, corpus composition, minimum-frequency thresholds and smoothing affect comparisons."
+  },
+  {
+    "id": "sketch-engine-greek-drama",
+    "title": "Greek Drama Corpus (Sketch Engine)",
+    "provider": "DraCor and Lexical Computing CZ (Sketch Engine)",
+    "url": "https://www.sketchengine.eu/dracor-drama-corpora/",
+    "access": "paid",
+    "licence": {
+      "name": "DraCor source data CC BY-SA 3.0 US, with play-level exceptions",
+      "url": "https://dracor.org/doc/corpora"
+    },
+    "data": "Ancient Greek drama from the historical Greek DraCor collection, largely sourced from the Perseus Digital Library. The live Sketch Engine build preloaded/drama_el was compiled in November 2023 and reports 269,334 words. Greek INTERA tags and word sketches apply a Modern Greek annotation pipeline to the ancient text.",
+    "citation": "https://doi.org/10.5281/zenodo.4284002",
+    "snacks": [],
+    "found": {
+      "date": "2026-11-29",
+      "context": "Greek words for wisdom"
+    },
+    "checked": "2026-11-29",
+    "notes": "Sketch Engine lists 39 plays, while the API exposes 40 document units. The current Greek DraCor collection is a different snapshot. DraCor identifies Menander's Dyskolos as Wikisource-derived, under CC BY-SA 3.0. Sketch Engine service terms also apply to its hosted access."
+  },
+  {
+    "id": "eltenten19",
+    "title": "Greek Web 2019 (elTenTen19)",
+    "provider": "Lexical Computing CZ (Sketch Engine)",
+    "url": "https://www.sketchengine.eu/eltenten-greek-corpus/",
+    "access": "licensed",
+    "licence": {
+      "name": "Sketch Engine Terms of Use",
+      "url": "https://www.sketchengine.eu/terms-of-use/"
+    },
+    "data": "Greek-language web pages collected in December 2019 and January 2020, tagged and lemmatised with TreeTagger and the Greek INTERA tagset. The May 2022 build has 2,342,091,029 words and offers concordances, word sketches and collocation counts.",
+    "citation": "https://www.sketchengine.eu/eltenten-greek-corpus/#bibliography",
+    "snacks": [],
+    "found": {
+      "date": "2026-11-29",
+      "context": "Greek words for wisdom"
+    },
+    "checked": "2026-11-29",
+    "notes": "The research preview used preloaded/eltenten19_tt3. It includes ancient quotations, religious writing, proper names and automatic tagging errors. Logged-in trial or subscription access. No web corpus is mirrored by the snack."
   },
   {
     "id": "hansard",
