@@ -105,7 +105,12 @@
     },
     "data": "Line-level Greek texts from editions of Aristotle and works transmitted under his name, with work, edition and location metadata. Most line files were exported from licensed TLG source editions and documented by work. The project also carries a separately lineated First1KGreek De Plantis and a TLG-derived Rhetorica ad Alexandrum outside corpus/greek.",
     "citation": "https://github.com/johnhboyer-sys/aristotle-reader/blob/19ac26c00348b4dd38f295add7d30cd3cb80fb99/corpus/greek/README.md",
-    "snacks": [],
+    "snacks": [
+      {
+        "title": "Greek words for wisdom",
+        "url": "https://researchsnacks.semanticmachines.fyi/2026-11-29-greek-words-for-wisdom/"
+      }
+    ],
     "found": {
       "date": "2026-11-29",
       "context": "Greek words for wisdom"
@@ -203,6 +208,10 @@
       {
         "title": "Literally: how close was I in 2011?",
         "url": "https://researchsnacks.semanticmachines.fyi/2026-11-19-literally-pet-peeve-redo/"
+      },
+      {
+        "title": "Greek words for wisdom",
+        "url": "https://researchsnacks.semanticmachines.fyi/2026-11-29-greek-words-for-wisdom/"
       }
     ],
     "found": {
@@ -926,7 +935,12 @@
     },
     "data": "Ancient Greek drama from the historical Greek DraCor collection, largely sourced from the Perseus Digital Library. The live Sketch Engine build preloaded/drama_el was compiled in November 2023 and reports 269,334 words. Greek INTERA tags and word sketches apply a Modern Greek annotation pipeline to the ancient text.",
     "citation": "https://doi.org/10.5281/zenodo.4284002",
-    "snacks": [],
+    "snacks": [
+      {
+        "title": "Greek words for wisdom",
+        "url": "https://researchsnacks.semanticmachines.fyi/2026-11-29-greek-words-for-wisdom/"
+      }
+    ],
     "found": {
       "date": "2026-11-29",
       "context": "Greek words for wisdom"
@@ -946,7 +960,12 @@
     },
     "data": "Greek-language web pages collected in December 2019 and January 2020, tagged and lemmatised with TreeTagger and the Greek INTERA tagset. The May 2022 build has 2,342,091,029 words and offers concordances, word sketches and collocation counts.",
     "citation": "https://www.sketchengine.eu/eltenten-greek-corpus/#bibliography",
-    "snacks": [],
+    "snacks": [
+      {
+        "title": "Greek words for wisdom",
+        "url": "https://researchsnacks.semanticmachines.fyi/2026-11-29-greek-words-for-wisdom/"
+      }
+    ],
     "found": {
       "date": "2026-11-29",
       "context": "Greek words for wisdom"
