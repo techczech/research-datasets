@@ -307,6 +307,31 @@
     "notes": "Considered as a known-language comparator; no corpus records were analysed. A visible sign catalogue does not establish that a complete machine-readable text corpus is available. The imprint reserves reuse rights."
   },
   {
+    "id": "common-crawl-statistics",
+    "title": "Common Crawl crawl statistics (language and domain distributions)",
+    "provider": "Common Crawl Foundation",
+    "url": "https://commoncrawl.github.io/cc-crawl-statistics/",
+    "access": "open",
+    "licence": {
+      "name": "Apache-2.0 for the statistics code and data repository; the crawled web content itself is subject to the pages' own rights and the Common Crawl terms of use",
+      "url": "https://github.com/commoncrawl/cc-crawl-statistics/blob/master/LICENSE"
+    },
+    "data": "Monthly summary tables for Common Crawl archives, including the number of pages whose primary language was detected as each of about 160 languages (CLD2), and the top-level domains of the latest crawl. Downloadable as CSV from the repository.",
+    "citation": "https://commoncrawl.github.io/cc-crawl-statistics/plots/languages",
+    "snacks": [
+      {
+        "title": "Is Czech the most represented language in Common Crawl per speaker?",
+        "url": "https://researchsnacks.semanticmachines.fyi/2026-12-05-czech-common-crawl-per-speaker/"
+      }
+    ],
+    "found": {
+      "date": "2026-12-05",
+      "context": "Is Czech the most represented language in Common Crawl per speaker?"
+    },
+    "checked": "2026-12-05",
+    "notes": "Language is the detector's primary language per page, so languages the detector has no category for are absent. The ccTLD table lists only the larger domains. The snack used 79 crawls from 2018-34 to 2026-47."
+  },
+  {
     "id": "ncbe-aba-bar-admission-guide",
     "title": "Comprehensive Guide to Bar Admission Requirements",
     "provider": "National Conference of Bar Examiners; American Bar Association Section of Legal Education and Admissions to the Bar",
@@ -849,6 +874,31 @@
     },
     "checked": "2026-11-21",
     "notes": "The snack cites household and nonprofit balance sheet B.101. Stocks of wealth and annual flows of payments or income measure different things."
+  },
+  {
+    "id": "fineweb-2-language-distribution",
+    "title": "FineWeb-2 language distribution",
+    "provider": "Hugging Face (FineWeb team)",
+    "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2",
+    "access": "open",
+    "licence": {
+      "name": "ODC-By 1.0 for the dataset",
+      "url": "https://opendatacommons.org/licenses/by/1-0/"
+    },
+    "data": "Multilingual web-text dataset built from Common Crawl, with a published table of documents and words per language and script. The snack used only that count table (from the project's GitHub repository), not the text.",
+    "citation": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2#citation-information",
+    "snacks": [
+      {
+        "title": "Is Czech the most represented language in Common Crawl per speaker?",
+        "url": "https://researchsnacks.semanticmachines.fyi/2026-12-05-czech-common-crawl-per-speaker/"
+      }
+    ],
+    "found": {
+      "date": "2026-12-05",
+      "context": "Is Czech the most represented language in Common Crawl per speaker?"
+    },
+    "checked": "2026-12-05",
+    "notes": "The table has no English and counts language-script pairs; the snack merged variants by language. It is a second web-based measure that shares Common Crawl as its source, so it is not independent evidence."
   },
   {
     "id": "gdelt",
@@ -2039,6 +2089,31 @@
     "notes": "Unicode encoding data does not amount to a corpus of ancient texts or proof that a language has been deciphered. Photographs and rubbings in repertoire proposals can have separate rights."
   },
   {
+    "id": "unicode-cldr-territory-language",
+    "title": "Unicode CLDR territory-language data",
+    "provider": "Unicode Consortium",
+    "url": "https://github.com/unicode-org/cldr/blob/release-49/common/supplemental/supplementalData.xml",
+    "access": "open",
+    "licence": {
+      "name": "Unicode License v3",
+      "url": "https://www.unicode.org/license.txt"
+    },
+    "data": "Per-territory data on the share of the population that uses each language and whether it has official status, with territory populations. Release 49 was used. Multiplying population by share gives approximate speaker counts per language, including second-language users.",
+    "citation": "https://cldr.unicode.org/index/downloads/cldr-49",
+    "snacks": [
+      {
+        "title": "Is Czech the most represented language in Common Crawl per speaker?",
+        "url": "https://researchsnacks.semanticmachines.fyi/2026-12-05-czech-common-crawl-per-speaker/"
+      }
+    ],
+    "found": {
+      "date": "2026-12-05",
+      "context": "Is Czech the most represented language in Common Crawl per speaker?"
+    },
+    "checked": "2026-12-05",
+    "notes": "Estimates are of language users, not native speakers. Variants of one language in the same territory (scripts, standard forms) overlap; the snack took the largest share per territory, which slightly undercounts Uzbek and Azerbaijani. Cross-checked against 37 languages' Ethnologue totals (r = 0.95)."
+  },
+  {
     "id": "un-treaty-collection",
     "title": "United Nations Treaty Collection",
     "provider": "United Nations Treaty Section",
@@ -2272,6 +2347,31 @@
     "notes": "A downloadable data file or API for programme duration was not confirmed. Coverage varies by country and year, and the nursing figures do not stand in for medical programmes. The portal's CC BY status is not established; the CC BY 4.0 terms of data.who.int cannot be assumed to apply to it."
   },
   {
+    "id": "wikipedia-language-editions",
+    "title": "Wikipedia language editions and Wikidata language codes",
+    "provider": "Wikimedia Foundation",
+    "url": "https://en.wikipedia.org/wiki/List_of_Wikipedias",
+    "access": "open",
+    "licence": {
+      "name": "CC BY-SA 4.0 (Wikipedia text); CC0 (Wikidata)",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "data": "The List of Wikipedias gives the article count of each language edition; Wikidata maps Wikimedia language codes to ISO 639 codes. English Wikipedia's list of languages by total number of speakers supplied Ethnologue 2026 totals used as a check on speaker counts.",
+    "citation": "https://en.wikipedia.org/wiki/Wikipedia:Citing_Wikipedia",
+    "snacks": [
+      {
+        "title": "Is Czech the most represented language in Common Crawl per speaker?",
+        "url": "https://researchsnacks.semanticmachines.fyi/2026-12-05-czech-common-crawl-per-speaker/"
+      }
+    ],
+    "found": {
+      "date": "2026-12-05",
+      "context": "Is Czech the most represented language in Common Crawl per speaker?"
+    },
+    "checked": "2026-12-05",
+    "notes": "Article counts are a rough proxy for written presence. The Ethnologue figures are reproduced second-hand through Wikipedia and were used only for a cross-check, not as the speaker source."
+  },
+  {
     "id": "world-bank-edstats-duration",
     "title": "World Bank EdStats and education duration indicators",
     "provider": "World Bank; underlying duration data from UNESCO Institute for Statistics",
@@ -2295,6 +2395,31 @@
     },
     "checked": "2026-11-22",
     "notes": "The portal warns that some indicators may not be current while EdStats is being revised. Duration series derived from UNESCO data are not independent of the UNESCO source. Coverage varies by country and year."
+  },
+  {
+    "id": "world-bank-internet-tertiary",
+    "title": "World Bank indicators: internet users and tertiary enrolment",
+    "provider": "World Bank",
+    "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS",
+    "access": "open",
+    "licence": {
+      "name": "CC BY 4.0",
+      "url": "https://datacatalog.worldbank.org/public-licenses#cc-by"
+    },
+    "data": "Country-year series including individuals using the internet as a percentage of population (IT.NET.USER.ZS, from ITU) and gross tertiary enrolment ratio (SE.TER.ENRR, from UNESCO), with a documented API and CSV downloads.",
+    "citation": "https://data.worldbank.org/indicator/SE.TER.ENRR",
+    "snacks": [
+      {
+        "title": "Is Czech the most represented language in Common Crawl per speaker?",
+        "url": "https://researchsnacks.semanticmachines.fyi/2026-12-05-czech-common-crawl-per-speaker/"
+      }
+    ],
+    "found": {
+      "date": "2026-12-05",
+      "context": "Is Czech the most represented language in Common Crawl per speaker?"
+    },
+    "checked": "2026-12-05",
+    "notes": "Used for the latest available year per country. Some countries have no recent value; indicators derived from ITU or UNESCO depend on those sources."
   },
   {
     "id": "world-directory-medical-schools",
