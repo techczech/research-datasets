@@ -622,6 +622,31 @@
     "notes": "Content is CC BY-NC-SA 4.0; software is GPL-3.0. This is a Linear B resource and does not provide a deciphered Linear A corpus."
   },
   {
+    "id": "eia-electric-power-monthly",
+    "title": "Electric Power Monthly",
+    "provider": "U.S. Energy Information Administration",
+    "url": "https://www.eia.gov/electricity/monthly/",
+    "access": "open",
+    "licence": {
+      "name": "Public domain with acknowledgement; third-party exceptions",
+      "url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    "data": "Monthly United States electricity statistics: generation, fuel consumption, sales, revenue and average retail prices by sector and state. Chapter 5 tables give average prices to ultimate customers; Table 5.3 by sector for the country and Table 5.6.A by state and sector. Tables download as spreadsheets; the latest months are preliminary.",
+    "citation": "https://www.eia.gov/about/copyrights_reuse.php",
+    "snacks": [
+      {
+        "title": "How much electricity does an AI model use? An estimate from its price",
+        "url": "https://researchsnacks.semanticmachines.fyi/2026-12-09-openai-water-electricity/"
+      }
+    ],
+    "found": {
+      "date": "2026-12-09",
+      "context": "How much electricity does an AI model use? An estimate from its price"
+    },
+    "checked": "2026-12-11",
+    "notes": "The snack used three industrial-sector prices from the release of 24 November 2026 (US July, Tennessee September, California September). Industrial tariffs stand in for what a data centre pays; actual contracts are not published. Recent months are revised in later releases, so record the release date."
+  },
+  {
     "id": "ebl",
     "title": "Electronic Babylonian Library (eBL)",
     "provider": "Ludwig Maximilian University of Munich",
@@ -919,6 +944,31 @@
     },
     "checked": "2026-11-21",
     "notes": "Vetted for the hawks-and-doves check, but requests failed and returned HTTP 429, so it supplied no analysed observations. Event data, document API coverage and the copyright of linked news articles are separate matters."
+  },
+  {
+    "id": "iea-global-ev-outlook-2026",
+    "title": "Global EV Outlook 2026",
+    "provider": "International Energy Agency",
+    "url": "https://www.iea.org/reports/global-ev-outlook-2026",
+    "access": "open",
+    "licence": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "data": "The IEA's annual report on electric vehicles: sales and stock by country and mode, charging infrastructure, battery demand and battery size, with chapters and downloadable data. The electric-vehicle batteries chapter gives the average battery size of new battery-electric cars by region.",
+    "citation": "https://www.iea.org/reports/global-ev-outlook-2026",
+    "snacks": [
+      {
+        "title": "How much electricity does your AI use? Ask your agent",
+        "url": "https://researchsnacks.semanticmachines.fyi/2026-12-10-ai-electricity-calculator/"
+      }
+    ],
+    "found": {
+      "date": "2026-12-11",
+      "context": "How much electricity does your AI use? Ask your agent"
+    },
+    "checked": "2026-12-11",
+    "notes": "The calculator uses one figure, an average battery close to 70 kWh for battery-electric cars sold in the EU in 2025 (China below 60 kWh), as the size of a full charge. Battery sizes differ widely by model and market."
   },
   {
     "id": "powell-thyne-coups",
@@ -1452,6 +1502,26 @@
     "notes": "The 2026 edition is also published (doi:10.1787/b4968bbc-en). Licence and table coverage differ by edition, so cite the edition and table used. It does not describe the route from degree to professional practice."
   },
   {
+    "id": "ofgem-typical-domestic-consumption-values",
+    "title": "Ofgem typical domestic consumption values",
+    "provider": "Ofgem",
+    "url": "https://www.ofgem.gov.uk/consultation/review-typical-domestic-consumption-values",
+    "access": "open",
+    "licence": {
+      "name": "Open Government Licence v3.0",
+      "url": "https://www.ofgem.gov.uk/copyright"
+    },
+    "data": "Ofgem's typical yearly gas and electricity use for low, medium and high consuming households in Great Britain, used in price-cap and tariff comparisons. The review page links the 2026 decision document with the revised values and the method behind them.",
+    "citation": "https://www.ofgem.gov.uk/consultation/review-typical-domestic-consumption-values",
+    "snacks": [],
+    "found": {
+      "date": "2026-12-11",
+      "context": "How much electricity does your AI use? Ask your agent"
+    },
+    "checked": "2026-12-11",
+    "notes": "Considered for a 'day of a typical home' unit and dropped: the electricity values exclude heating, because most British homes heat with gas, so they read oddly next to a heater unit."
+  },
+  {
     "id": "oanc",
     "title": "Open American National Corpus (OANC)",
     "provider": "American National Corpus Project",
@@ -1520,6 +1590,31 @@
     },
     "checked": "2026-11-21",
     "notes": "Named as a known-language comparator, without analysis of its corpus records. Direct verification failed on the main host’s certificate chain and the documentation host timed out; indexed provider documentation states the default licence and exceptions. Current page contents were not fully verified."
+  },
+  {
+    "id": "openai-inference-energy-water",
+    "title": "OpenAI inference water and energy use (per-query measurements)",
+    "provider": "OpenAI",
+    "url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf",
+    "access": "open",
+    "licence": {
+      "name": "No reuse licence stated",
+      "url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf"
+    },
+    "data": "A December 2026 OpenAI paper (Chun, Donnelly, Mohammad and Gaubert) reporting facility and IT electricity, onsite water and electricity-generation water per ChatGPT query, as median, 90th percentile and mean, from sampled data-centre sites. Table 1 and Section 4 hold the figures; the underlying measurements are not released.",
+    "citation": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+    "snacks": [
+      {
+        "title": "How much electricity does an AI model use? An estimate from its price",
+        "url": "https://researchsnacks.semanticmachines.fyi/2026-12-09-openai-water-electricity/"
+      }
+    ],
+    "found": {
+      "date": "2026-12-09",
+      "context": "How much electricity does an AI model use? An estimate from its price"
+    },
+    "checked": "2026-12-11",
+    "notes": "Published summary figures only, not a downloadable dataset; the snack transcribed six values with printed page locators. Per-query figures depend on OpenAI's own query mix and site sample, which the paper does not break down by model."
   },
   {
     "id": "openetruscan",
